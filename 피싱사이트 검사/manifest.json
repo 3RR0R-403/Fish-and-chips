@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing Checker",
+  "version": "1.0",
+  "description": "URL을 입력하면 VirusTotal로 피싱사이트 여부를 확인합니다.",
+  "permissions": ["scripting"],
+  "host_permissions": ["https://www.virustotal.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "icons": {
+    "128": "111.png"
+  }
+}
